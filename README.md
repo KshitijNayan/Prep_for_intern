@@ -14,25 +14,13 @@ A repo where I add whatever I learnt in my whole week as frequently as possible 
 
 
 
-There are sector wise folders in the repository named as:
-
-\- DSA
-
-\- Machine Learning
-
-\- Deep Learning
-
-\- System Design
-
-\- Web Development
-
-
+There are sector wise folders in the repository:
 
 
 
 ```text
 
-Prep\_for\_intern/
+Prep\_for\_intern
 
 ├── DSA/
 
