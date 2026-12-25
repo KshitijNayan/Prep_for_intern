@@ -10,7 +10,7 @@ A repo where I add whatever I learnt in my whole week as frequently as possible 
 
 
 
-##### General structure of the repository:
+#### General structure of the repository:
 
 
 
@@ -27,10 +27,6 @@ There are sector wise folders in the repository named as:
 \- Web Development
 
 
-
-```text
-
-Inside every folder there is a subfolder named as `Lecture 'k'` along with the particular topic taught in that lecture.
 
 
 
@@ -49,4 +45,12 @@ Prep\_for\_intern/
 ├── Web Development/
 
 └── README.md
+
+```
+
+
+
+Inside every folder there is a subfolder named as `Lecture 'k'` along with the particular topic taught in that lecture.
+
+
 
