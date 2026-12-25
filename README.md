@@ -7,11 +7,13 @@ A repo where I add whatever I learnt in my whole week as frequently as possible 
 ### 🔍 How to Find Anything:
 
 ```text
-1->Quick Browse: Open the domain folder you need (DSA, Machine Learning, etc.) and locate the Lecture_<k>_<Topic> folder for the notes, raw thoughts, and references.
+	1. Quick Browse: Open the domain folder you need (DSA, Machine Learning, etc.) 
+		Locate the Lecture_<k>_<Topic> folder for the notes, raw thoughts, and references.
 
-2->Global Search: Press / (or Ctrl + K / Cmd + K) anywhere in this GitHub repository to search across all files, keywords, and raw notes instantly.
+	2. Global Search: Press / (or Ctrl + K / Cmd + K) anywhere in this GitHub repository
+		It allows to search across all files, keywords, and raw notes instantly.
 
-3->Jump via Index: Use the Master Index below to jump directly to a topic or filter with Ctrl + F on this page.
+	3. Jump via Index: Use Ctrl + F to find & jump directly to a topic or filter on this page.
 ```
 
 
