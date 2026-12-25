@@ -6,10 +6,6 @@ A repo where I add whatever I learnt in my whole week as frequently as possible 
 
 
 
-\---
-
-
-
 #### General structure of the repository:
 
 
@@ -22,16 +18,12 @@ There are sector wise folders in the repository:
 
 Prep_for_intern
 
-├── DSA/
-
-├── Machine Learning/
-
-├── Deep Learning/
-
-├── System Design/
-
-├── Web Development/
-
+├── DSA
+├── Machine Learning
+├── Deep Learning
+├── System Design
+├── Web Development
+│
 └── README.md
 
 ```
