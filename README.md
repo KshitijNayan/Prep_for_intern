@@ -1,60 +1,60 @@
 # \# Prep\_for\_intern
 
-# 
 
-# A repo where I add whatever I learnt in my whole week as frequently as possible with all my raw thoughts and everything I searched and got about those topics, while preparing for internship.
 
-# 
+A repo where I add whatever I learnt in my whole week as frequently as possible with all my raw thoughts and everything I searched and got about those topics, while preparing for internship.
 
-# \---
 
-# 
 
-# \## General structure of the repository:
+\---
 
-# 
 
-# There are sector wise folders in the repository named as:
 
-# \- DSA
+\## General structure of the repository:
 
-# \- Machine Learning
 
-# \- Deep Learning
 
-# \- System Design
+There are sector wise folders in the repository named as:
 
-# \- Web Development
+\- DSA
 
-# 
+\- Machine Learning
 
-# Inside every folder there is a subfolder named as `Lecture 'k'` along with the particular topic taught in that lecture.
+\- Deep Learning
 
-# 
+\- System Design
 
-# ```text
+\- Web Development
 
-# Prep\_for\_intern/
 
-# ├── DSA/
 
-# │   └── Lecture 'k' - Topic/
+Inside every folder there is a subfolder named as `Lecture 'k'` along with the particular topic taught in that lecture.
 
-# ├── Machine Learning/
 
-# │   └── Lecture 'k' - Topic/
 
-# ├── Deep Learning/
+```text
 
-# │   └── Lecture 'k' - Topic/
+Prep\_for\_intern/
 
-# ├── System Design/
+├── DSA/
 
-# │   └── Lecture 'k' - Topic/
+│   └── Lecture 'k' - Topic/
 
-# ├── Web Development/
+├── Machine Learning/
 
-# │   └── Lecture 'k' - Topic/
+│   └── Lecture 'k' - Topic/
 
-# └── README.md
+├── Deep Learning/
+
+│   └── Lecture 'k' - Topic/
+
+├── System Design/
+
+│   └── Lecture 'k' - Topic/
+
+├── Web Development/
+
+│   └── Lecture 'k' - Topic/
+
+└── README.md
 
