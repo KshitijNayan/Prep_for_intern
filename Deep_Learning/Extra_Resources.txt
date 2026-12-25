@@ -1,0 +1,23 @@
+Data Science Interview Theory questions:
+
+https://github.com/patrickloeber/data-science-interviews/blob/master/theory.md
+
+
+NumPy Crash-course notebook:
+
+https://github.com/patrickloeber/python-engineer-notebooks/blob/master/general/Numpy%20Crash%20Course.ipynb
+
+
+All about Python:
+
+https://github.com/patrickloeber/python-engineer-notebooks/tree/master/advanced-python
+
+
+A little extra about python:
+
+https://github.com/patrickloeber/python-knowledge
+
+
+All about TensorFlow, RNN, CNN, NLP, Neural Network everything:
+
+https://github.com/patrickloeber/tensorflow-course

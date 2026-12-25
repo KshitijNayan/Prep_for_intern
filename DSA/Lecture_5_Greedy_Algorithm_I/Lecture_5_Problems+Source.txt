@@ -1,0 +1,17 @@
+Problem 1
+https://leetcode.com/problems/assign-cookies/description/
+
+Problem 2
+https://leetcode.com/problems/lemonade-change/description/
+
+Problem 3
+https://takeuforward.org/practice/dsa/fractional-knapsack
+
+Problem 4
+https://leetcode.com/problems/jump-game/
+
+
+These are all from striver's DSA Sheet, the solution to them is mine along with my raw thought along with working & verified code + gone through striver's code too
+
+Striver's DSA Sheet:
+https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet
