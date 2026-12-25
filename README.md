@@ -20,7 +20,7 @@ There are sector wise folders in the repository:
 
 ```text
 
-Prep\_for\_intern
+Prep_for_intern
 
 ├── DSA/
 
