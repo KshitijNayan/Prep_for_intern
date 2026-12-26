@@ -1,0 +1,20 @@
+Problem 1:
+https://takeuforward.org/practice/dsa/shortest-job-first
+
+Problem 2:
+https://takeuforward.org/practice/dsa/job-sequencing-problem
+
+Problem 3:
+https://takeuforward.org/practice/dsa/n-meetings-in-one-room
+
+Problem 4:
+https://takeuforward.org/practice/dsa/non-overlapping-intervals
+
+
+These are all from striver's DSA Sheet, the solution to them is mine along with my raw thought along with working & verified code + gone through striver's code too
+
+Striver's DSA Sheet:
+https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet
+
+The questions on 'takeuforward' to which they ask for premium use Gemini to get them checked(Not GPT)
+(Only some questions are like that)
