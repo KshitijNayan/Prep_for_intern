@@ -30,6 +30,7 @@ Prep_for_intern
 ├── DSA
 ├── Deep_Learning
 ├── Machine_Learning
+├── Generative_AI
 ├── System_Design
 ├── Web_Development
 │
